@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KSM Dental Clinic — Ужгород</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        html { scroll-behavior: smooth; }
+        .price-row:nth-child(even) { background-color: #f9fafb; }
+        .team-img { width: 100%; height: 380px; object-fit: cover; background-color: #f1f5f9; transition: transform 0.5s ease; }
+        .category-card { border-radius: 1.5rem; overflow: hidden; border: 1px solid #e2e8f0; background: white; box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1); }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-900 font-sans">
+
+    <header class="bg-white/95 backdrop-blur-sm sticky top-0 z-50 border-b border-slate-100">
+        <div class="container mx-auto px-4 py-4 flex justify-between items-center">
+            <div class="text-2xl font-black text-blue-600 tracking-tight">KSM DENTAL</div>
+            <div class="hidden lg:flex space-x-8 font-bold text-sm uppercase tracking-wider">
+                <a href="#team" class="hover:text-blue-600 transition">Команда</a>
+                <a href="#price-list" class="hover:text-blue-600 transition">Прайс</a>
+                <a href="#footer" class="hover:text-blue-600 transition">Контакти</a>
+            </div>
+            <a href="tel:+380509084765" class="bg-blue-600 text-white px-6 py-2.5 rounded-full font-bold hover:bg-blue-700 transition shadow-lg shadow-blue-200">
+                Записатися
+            </a>
+        </div>
+    </header>
+
+    <section class="py-20 bg-gradient-to-br from-blue-50 via-white to-blue-50">
+        <div class="container mx-auto px-4 text-center">
+            <h1 class="text-4xl md:text-6xl font-black mb-6 text-slate-900 leading-tight">Ваша посмішка — <br><span class="text-blue-600">наша турбота</span></h1>
+            <p class="text-lg text-slate-600 mb-10 max-w-2xl mx-auto font-medium">Професійна стоматологія в самому центрі Ужгорода. Сучасне обладнання та досвідчені лікарі.</p>
+            
+            <div class="flex flex-wrap justify-center gap-4">
+                <a href="#price-list" class="bg-blue-600 text-white px-10 py-4 rounded-2xl font-bold shadow-xl shadow-blue-200 hover:bg-blue-700 transition transform hover:-translate-y-1">
+                    Повний прайс
+                </a>
+                <a href="https://www.google.com/maps/dir/?api=1&destination=пл.+Корятовича+31,+Ужгород" target="_blank" class="bg-white border-2 border-slate-200 text-slate-700 px-10 py-4 rounded-2xl font-bold hover:border-blue-600 hover:text-blue-600 transition transform hover:-translate-y-1">
+                    📍 Прокласти маршрут
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section id="team" class="py-24 bg-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-black text-center mb-16 uppercase tracking-widest text-slate-800">Наша Команда</h2>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-8">
+                
+                <div class="text-center group">
+                    <div class="rounded-3xl overflow-hidden mb-6 shadow-2xl shadow-slate-200">
+                        <img src="Княжанська.jpg" alt="Княжанська Світлана" class="team-img group-hover:scale-105" onerror="this.src='https://via.placeholder.com/400x500?text=Knyazhanska'">
+                    </div>
+                    <h3 class="font-bold text-xl leading-tight">Княжанська Світлана</h3>
+                    <p class="text-blue-600 font-semibold mt-1">Головний лікар</p>
+                </div>
+
+                <div class="text-center group">
+                    <div class="rounded-3xl overflow-hidden mb-6 shadow-2xl shadow-slate-200">
+                        <img src="Блажевич.jpg" alt="Блажевич Наталія" class="team-img group-hover:scale-105" onerror="this.src='https://via.placeholder.com/400x500?text=Blazhevich'">
+                    </div>
+                    <h3 class="font-bold text-xl leading-tight">Блажевич Наталія</h3>
+                    <p class="text-blue-600 font-semibold mt-1">Лікар</p>
+                </div>
+
+                <div class="text-center group">
+                    <div class="rounded-3xl overflow-hidden mb-6 shadow-2xl shadow-slate-200">
+                        <img src="Тютюнник.jpg" alt="Тютюнник Андрій" class="team-img group-hover:scale-105" onerror="this.src='https://via.placeholder.com/400x500?text=Tyutyunnyk'">
+                    </div>
+                    <h3 class="font-bold text-xl leading-tight">Тютюнник Андрій</h3>
+                    <p class="text-blue-600 font-semibold mt-1">Хірург-імплантолог</p>
+                </div>
+
+                <div class="text-center group">
+                    <div class="rounded-3xl overflow-hidden mb-6 shadow-2xl shadow-slate-200">
+                        <img src="Гамала.jpg" alt="Гамала Світлана" class="team-img group-hover:scale-105" onerror="this.src='https://via.placeholder.com/400x500?text=Hamala'">
+                    </div>
+                    <h3 class="font-bold text-xl leading-tight">Гамала Світлана</h3>
+                    <p class="text-blue-600 font-semibold mt-1">Асистент</p>
+                </div>
+
+                <div class="text-center group">
+                    <div class="rounded-3xl overflow-hidden mb-6 shadow-2xl shadow-slate-200">
+                        <img src="Головей.jpg" alt="Головей Мар'яна" class="team-img group-hover:scale-105" onerror="this.src='https://via.placeholder.com/400x500?text=Holovey'">
+                    </div>
+                    <h3 class="font-bold text-xl leading-tight">Головей Мар'яна</h3>
+                    <p class="text-blue-600 font-semibold mt-1">Асистент</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="price-list" class="py-24 bg-slate-50 text-sm md:text-base">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-black text-center mb-16 uppercase tracking-widest">Прайс лист</h2>
+            <div class="max-w-4xl mx-auto space-y-10">
+                
+                <div class="category-card">
+                    <div class="bg-blue-600 text-white px-6 py-4 font-bold uppercase tracking-wide">Загальні послуги</div>
+                    <div class="p-2 space-y-1">
+                        <div class="price-row flex justify-between p-3 border-b border-slate-50"><span>Консультація</span><span class="font-bold text-green-600">безкоштовно</span></div>
+                        <div class="price-row flex justify-between p-3 border-b border-slate-50"><span>Використання кофердама (оптергейта)</span><span>300</span></div>
+                        <div class="price-row flex justify-between p-3 border-b border-slate-50"><span>Засоби захисту</span><span>300</span></div>
+                        <div class="price-row flex justify-between p-3 border-b border-slate-50"><span>Рентген прицільний</span><span>200</span></div>
+                        <div class="price-row flex justify-between p-3 border-b border-slate-50"><span>Знеболення ін’єкційне карпульне</span><span>350</span></div>
+                        <div class="price-row flex justify-between p-3"><span>Знеболення аплікаційне</span><span>70</span></div>
+                    </div>
+                </div>
+
+                <div class="category-card">
+                    <div class="bg-blue-600 text-white px-6 py-4 font-bold uppercase tracking-wide">Лікування карієсу та реставрації</div>
+                    <div class="p-2 space-y-1">
+                        <div class="price-row flex justify-between p-3 border-b border-slate-50"><span>Зняття старої пломби</span><span>200</span></div>
+                        <div class="price-row flex justify-between p-3 border-b border-slate-50 font-medium"><span>Фотополімерна пломба (економ.)</span><span>900</span></div>
+                        <div class="price-row flex justify-between p-3 border-b border-slate-50 font-medium"><span>Фотополімерна пломба</span><span>1200</span></div>
+                        <div class="price-row flex justify-between p-3 border-b border-slate-50"><span>Реставрація зуба фотополімером</span><span>1800-2500</span></div>
+                        <div class="price-row flex justify-between p-3 border-b border-slate-50 font-bold bg-slate-50">Лікувальні прокладки</div>
+                        <div class="price-row flex justify-between p-3 border-b border-slate-50 pl-8 text-sm italic text-slate-600"><span>Лікувальна прокладка СІЦ</span><span>350</span></div>
+                        <div class="price-row flex justify-between p-3 border-b border-slate-50 pl-8 text-sm italic text-slate-600"><span>Прокладка кальційвмісна</span><span>200</span></div>
+                        <div class="price-row flex justify-between p-3 border-b border-slate-50 pl-8 text-sm italic text-slate-600"><span>МТА (Триоксидент)</span><span>550</span></div>
+                        <div class="price-row flex justify-between p-3 border-b border-slate-50"><span>Рідкий композит</span><span>400</span></div>
+                        <div class="price-row flex justify-between p-3"><span>Накладання девіталізуючої пасти</span><span>150</span></div>
+                    </div>
+                </div>
+
+                <div class="category-card">
+                    <div class="bg-blue-600 text-white px-6 py-4 font-bold uppercase tracking-wide">Хірургія та Імплантація</div>
+                    <div class="p-2 space-y-1">
+                        <div class="price-row flex justify-between p-3 border-b border-slate-50"><span>Видалення зуба 3-4 ст. рухомості</span><span>380</span></div>
+                        <div class="price-row flex justify-between p-3 border-b border-slate-50"><span>Видалення зуба просте (складне)</span><span>700 (1200)</span></div>
+                        <div class="price-row flex justify-between p-3 border-b border-slate-50"><span>Видалення атипове (зуб мудрості)</span><span>3500</span></div>
+                        <div class="price-row flex justify-between p-3 border-b border-slate-50"><span>Лікування періоститу (розтин)</span><span>850</span></div>
+                        <div class="price-row flex justify-between p-3 border-b border-slate-50"><span>PRF (1 або 2 пробірки)</span><span>1000/1600</span></div>
+                        <div class="price-row flex justify-between p-3 border-b border-slate-50 font-bold text-blue-700 bg-blue-50">Імплантація</div>
+                        <div class="price-row flex justify-between p-3 border-b border-slate-100 pl-8"><span>1 імплантат (INNO) Корея</span><span>350€ / 400€*</span></div>
+                        <div class="price-row flex justify-between p-3 border-b border-slate-100 pl-8"><span>1 імплантат (MIS, Alfa Bio) Ізраїль</span><span>350€*</span></div>
+                        <div class="price-row flex justify-between p-3"><span>Видалення імплантів</span><span>2800-3000</span></div>
+                    </div>
+                </div>
+
+                <div class="category-card">
+                    <div class="bg-blue-600 text-white px-6 py-4 font-bold uppercase tracking-wide">Гігієна та Пародонтологія</div>
+                    <div class="p-2 space-y-1">
+                        <div class="price-row flex justify-between p-3 border-b border-slate-50 font-bold bg-blue-50">Вектор-терапія (2 щелепи)<span>4500</span></div>
+                        <div class="price-row flex justify-between p-3 border-b border-slate-50"><span>Професійне чищення ультразвуком</span><span>900</span></div>
+                        <div class="price-row flex justify-between p-3 border-b border-slate-50"><span>Air-Flow (содоструй)</span><span>1800</span></div>
+                        <div class="price-row flex justify-between p-3"><span>Відбілювання професійне</span><span>2600-4500</span></div>
+                    </div>
+                </div>
+
+                <div class="category-card">
+                    <div class="bg-blue-600 text-white px-6 py-4 font-bold uppercase tracking-wide">Протезування</div>
+                    <div class="p-4 space-y-4">
+                        <div class="grid md:grid-cols-2 gap-8">
+                            <div class="space-y-2">
+                                <h4 class="font-bold text-blue-800 border-b pb-1 mb-2">Незнімне</h4>
+                                <div class="flex justify-between"><span>Мет./керамічна коронка</span><span class="font-bold">70€*</span></div>
+                                <div class="flex justify-between"><span>Коронка діоксид цирконія</span><span class="font-bold">180€*</span></div>
+                                <div class="flex justify-between"><span>Вінір (E-Max)</span><span class="font-bold">200€*</span></div>
+                            </div>
+                            <div class="space-y-2">
+                                <h4 class="font-bold text-blue-800 border-b pb-1 mb-2">Знімне</h4>
+                                <div class="flex justify-between"><span>Повний знімний протез</span><span class="font-bold">130€*</span></div>
+                                <div class="flex justify-between"><span>Бюгельний на замках</span><span class="font-bold">450€*</span></div>
+                                <div class="flex justify-between"><span>Нейлоновий протез</span><span class="font-bold">150-200€*</span></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <p class="text-center text-slate-400 text-xs italic">* Оплата проводиться в гривнях згідно з курсом на день розрахунку.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer id="footer" class="bg-slate-900 text-white py-16">
+        <div class="container mx-auto px-4 grid md:grid-cols-3 gap-12 text-center md:text-left">
+            <div>
+                <h4 class="text-xl font-black mb-6 text-blue-400">KSM Dental</h4>
+                <p class="text-slate-400 leading-relaxed italic">Ваша впевненість у кожній посмішці. <br>Понад 10 років успішної практики.</p>
+            </div>
+            <div>
+                <h4 class="text-lg font-bold mb-6 underline decoration-blue-500">Контакти</h4>
+                <p class="mb-3"><i class="fas fa-map-marker-alt mr-3 text-blue-400"></i> пл. Корятовича 31/7, Ужгород</p>
+                <p class="mb-3"><i class="fas fa-phone mr-3 text-blue-400"></i> +38 (050) 908-47-65</p>
+                <p><i class="fas fa-envelope mr-3 text-blue-400"></i> ksmdental@gmail.com</p>
+            </div>
+            <div>
+                <h4 class="text-lg font-bold mb-6 underline decoration-blue-500">Графік роботи</h4>
+                <p class="mb-2 text-slate-300">Пн - Пт: 09:00 — 18:00</p>
+                <p class="mb-2 text-slate-300">Субота: 09:00 — 14:00</p>
+                <p class="text-red-400 font-bold italic text-sm mt-4 uppercase">Неділя: Вихідний</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
